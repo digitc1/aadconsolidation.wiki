@@ -1,14 +1,15 @@
 # Azure AD Consolidation
 
 ## Introduction
-The purpose of this project is to migrate all the subscriptions owned by the European Commission to a single tenant in order to facilitate the management and governance of the accounts.
+The purpose of this project is to migrate all the subscriptions owned by the European Commission and Executive Agencies to a single tenant in order to facilitate the management and governance of the accounts.
+A high level presentation can be found in [the Teams of the Cloud Community of Practice of the European Institutions](https://teams.microsoft.com/l/message/19:7f980788d4e642b8923a6f27c22d9fb7@thread.tacv2/1624962447678?tenantId=b24c8b06-522c-46fe-9080-70926f8dddb1&groupId=16a3fbb8-bd15-4152-a48c-8be748fb08e0&parentMessageId=1624962447678&teamName=GRP-Cloud%20Community%20of%20Practice&channelName=Security%20and%20Data%20Protection&createdTime=1624962447678)
 
 ## Code Repository
 The code repository contains 2 files:
 * source.sh
 * target.ps1
 
-The first one, source.sh, is a cli script intended to be run on the source account which will create an archive containing all the information to be transfered. This archive can then be downloaded and uploaded to the destination account.
+The first one, source.sh, is a cli script intended to be run on the source account which will create an archive containing all the information to be transferred. This archive can then be downloaded and uploaded to the destination account.
 
 The second one, target.ps1, is a PowerShell script intended to be run on the target account which will recreate all the Azure assets existing in the source account based on the information provided by the shared archive.
 
